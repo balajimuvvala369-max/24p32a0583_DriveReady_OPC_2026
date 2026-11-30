@@ -1,6 +1,6 @@
 # Day 1 – LLM Fundamentals and First API Call
 
-**Roll Number:** 24B11AI243  
+**Roll Number:** 24P32A0583  
 **Program:** Drive Ready OPC 2026 | Aditya University
 
 ## What I learned
